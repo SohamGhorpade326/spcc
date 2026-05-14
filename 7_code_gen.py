@@ -1,4 +1,12 @@
 # Basic Blocks and Flow Graph
+#7
+#a=b+c
+#if a>10 goto 6
+#t1=a*2
+#b=t1+d
+#goto 7
+#c=a+b
+#d=c+1
 
 n = int(input("Enter number of TAC instructions: "))
 
